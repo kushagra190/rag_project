@@ -1,0 +1,227 @@
+%-------------------------
+% Resume — Data Analytics & ML, ATS-Optimized
+%-------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\input{glyphtounicode}
+
+%---------- PAGE STYLE ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%---------- MARGINS ----------
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%---------- SECTION FORMATTING ----------
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%---------- CUSTOM COMMANDS ----------
+
+\newcommand{\resumeItem}[1]{
+  \item\small{#1\vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \small{#2} \\
+      \textit{\small#3} & \textit{\small#4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%              RESUME STARTS HERE
+%-------------------------------------------
+
+\begin{document}
+
+%---------- HEADING ----------
+\begin{center}
+    \textbf{\Huge\scshape Shivang Raj Singh} \\[2pt]
+    \small
+    \faPhone\ +91 7991760871 \enspace$|$\enspace
+    \href{mailto:shivangrajpoot20@gmail.com}{\faEnvelope\ \underline{E-mail}} \enspace$|$\enspace
+    \href{https://www.linkedin.com/in/shivang-raj-singh-a20886244}{\faLinkedin\ \underline{LinkedIn}} \enspace$|$\enspace
+    \href{https://github.com/shivangraj20}{\faGithub\ \underline{GitHub}} \enspace$|$\enspace
+    \href{https://leetcode.com/u/shivangrajpoot20/}{\faCode\ \underline{LeetCode}}
+\end{center}
+
+
+%-----------PROFESSIONAL SUMMARY-----------
+% \section{Summary}
+%   \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%       Aspiring Data Analyst and Machine Learning enthusiast pursuing B.Tech in CSE with hands-on experience in building end-to-end data pipelines, interactive dashboards, and AI-powered applications. Proficient in Python, SQL, and Power BI with a strong foundation in data structures, algorithms, and statistical analysis. Passionate about transforming raw data into actionable business insights.
+%     }}
+%   \end{itemize}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {KIET Group of Institutions}{Ghaziabad, India}
+      {Bachelor of Technology in Computer Science and Engineering}{2023 -- 2027}
+
+    \resumeSubheading
+      {Vinayak Academy Int. Sen. Sec. School}{Orai, India}
+      {Intermediate Science (CBSE Board) -- 83.6\%}{2022}
+
+    \resumeSubheading
+      {Vinayak Academy Int. Sen. Sec. School}{Orai, India}
+      {High School (CBSE Board) -- 91\%}{2020}
+
+  \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Data Analytics Simulation}{2025}
+      {Deloitte Virtual Internship}{(Remote)}
+      \resumeItemListStart
+        \resumeItem{Analyzed industrial telemetry datasets using \textbf{Tableau} to uncover machine downtime patterns and operational inefficiencies}
+        \resumeItem{Conducted forensic analysis on compensation data to identify inconsistencies and potential pay equity gaps}
+        \resumeItem{Built interactive dashboards and visual reports to communicate insights effectively to non-technical stakeholders}
+        \resumeItem{Presented data-driven recommendations to simulated leadership teams, improving decision-making clarity}
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Coordinator}{2024 -- Present}
+    %   {Wipro Center of Excellence, KIET}{Ghaziabad, India}
+    %   \resumeItemListStart
+    %     \resumeItem{Organized and managed technical workshops and hackathons, impacting \textbf{100+ students} across multiple departments}
+    %     \resumeItem{Coordinated with industry mentors and internal teams to ensure smooth execution of training programs}
+    %     \resumeItem{Handled event planning, scheduling, and participant engagement to improve overall learning outcomes}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------PROJECTS-----------
+\section{Projects}
+  \resumeSubHeadingListStart
+\resumeProjectHeading
+  {\textbf{RAG Pipeline} $|$ \emph{Python, FAISS, Sentence-Transformers, Groq API}
+  \href{https://github.com/shivangraj20/rag_project}{\faLink}}{}
+  \resumeItemListStart
+    \resumeItem{Built a \textbf{Retrieval-Augmented Generation} pipeline that loads \textbf{.txt/.pdf} files, splits them into chunks, and stores their embeddings in a \textbf{FAISS} vector index for similarity-based retrieval}
+    \resumeItem{Used \textbf{Sentence-Transformers (all-MiniLM-L6-v2)} to convert text chunks into vector embeddings and \textbf{FAISS IndexFlatL2} to find the most relevant chunks for a given user query}
+    \resumeItem{Connected the retrieval output to \textbf{Groq API (LLaMA 3.3 70B)} to generate answers grounded in the retrieved context, reducing hallucinated responses}
+  \resumeItemListEnd
+   \resumeProjectHeading
+{\textbf{End-to-End Azure Databricks Data Pipeline} $|$ \emph{Azure Data Lake Gen2, Azure Databricks, PySpark, SQL}
+\href{https://github.com/your-github-link}{\faLink}}{}
+\resumeItemListStart
+    \resumeItem{Built an end-to-end ETL pipeline to ingest, clean, and transform retail datasets using \textbf{Azure Data Lake Gen2} and \textbf{Azure Databricks}.}
+    \resumeItem{Implemented a \textbf{Bronze, Silver, and Gold} Medallion Architecture using PySpark for data cleaning and transformation.}
+    \resumeItem{Stored processed data in \textbf{Azure Data Lake Gen2} and performed SQL-based analysis to generate business-ready datasets.}
+   \resumeItem{Connected \textbf{Power BI} directly to Azure Data Lake Gen2 to generate interactive reports and visualize key business metrics.}
+\resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{HR Analytics Dashboard} $|$ \emph{Power BI, SQL, Python}
+      \href{https://github.com/shivangraj20/BI-Projects}{\faLink}}{}
+      \resumeItemListStart
+        \resumeItem{Analyzed attrition data of \textbf{1,400+ employees} to identify key drivers such as tenure, department, and job role}
+        \resumeItem{Automated HR reporting workflows, reducing manual analysis effort and time}
+        \resumeItem{Built \textbf{10+ interactive KPI \& Charts} using DAX measures to track attrition rates and workforce trends}
+        \resumeItem{Designed drill-through reports enabling department-level analysis of employee retention and salary distributions}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{Programming Languages:}{
+        Python,
+        SQL,
+        C++} \\
+      \textbf{Data Science \& ML:}{
+        Pandas,
+        NumPy,
+        Data Cleaning,
+        Feature Engineering,
+        EDA} \\
+      \textbf{Visualization \& BI:}{
+        Power BI,
+        Matplotlib, 
+        Seaborn
+        } \\
+      \textbf{Databases \& Tools:}{
+        SQL,
+        Git,
+        GitHub,
+        Jupyter Notebook,
+        VS Code} \\
+      \textbf{Core Competencies:}{
+        Database Management System,
+        Operating System
+        }
+    }}
+  \end{itemize}
+
+%-----------CERTIFICATIONS & ACHIEVEMENTS-----------
+\section{Certifications \& Achievements}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+      \textbf{AWS Certified Cloud Practitioner} -- Amazon Web Services (AWS)
+\href{https://www.credly.com/badges/42a6f5a5-8c90-495b-82c1-cee3cec162fe/public_url}{\faLink} \\
+      \textbf{Python Certification} -- Infosys
+      \href{https://drive.google.com/file/d/1LlRHI_0ieWu54qjcPXo5sBY-3X8-8lZu/view?usp=drive_link}{\faLink} \\
+      \textbf{Power BI Certification} -- LinkedIn Learning
+      \href{https://drive.google.com/file/d/150tqeRsuIrvBg4yBuHxE3GVeGzel_ZVE/view?usp=drive_link}{\faLink} \\
+%       \textbf{Networking Basics} -- Cisco Networking Academy
+% \href{https://www.credly.com/badges/c4ae6e34-d65c-4f65-85a7-cdeb18579160/public_url}{\faLink} \\
+      % \textit{Activities:} \\[2pt]
+      \textbf{Coordinator}, Wipro Center of Excellence, KIET -- Organized technical workshops and hackathons impacting 100+ students.
+      \textbf{Core Executive}, KIET Pool Club -- Organized 5+ competitive tournaments with 50+ participants.
+    }}
+  \end{itemize}
+
+%-------------------------------------------
+\end{document}

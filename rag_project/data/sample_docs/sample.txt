@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with text generation. Instead of relying only on knowledge stored in a language model's parameters, RAG retrieves relevant documents from an external knowledge base and uses them as context for generating answers.
+
+A typical RAG pipeline has three stages: ingestion, retrieval, and generation. During ingestion, documents are split into chunks and converted into vector embeddings using an embedding model. These embeddings are stored in a vector database such as FAISS, Chroma, or Pinecone.
+
+During retrieval, a user query is embedded using the same embedding model. The vector database is searched for the most similar chunks using a similarity metric like cosine similarity. The top-k most relevant chunks are returned.
+
+During generation, the retrieved chunks are combined with the original query into a prompt. This prompt is sent to a language model, which generates an answer grounded in the retrieved context. This reduces hallucination and allows the model to answer questions about information it was never trained on.
+
+RAG is widely used for building chatbots over private documents, customer support systems, and research assistants. Local RAG pipelines can be built entirely with open-source tools like sentence-transformers for embeddings, FAISS for vector search, and Ollama for running local language models, avoiding any API costs.
